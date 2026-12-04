@@ -1,0 +1,8 @@
+{
+  "venvPath": "app",
+  "venv": ".venv",
+  "include": ["app/backend"],
+  "extraPaths": ["app/backend", "app/.venv/Lib/site-packages"],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}

@@ -1,0 +1,29 @@
+# Local-only raw reference files (never publish)
+/data/
+
+# Runtime data, archives, logs, local project memory
+/app/data/
+/app/MEMORY.md
+
+# Python
+.venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local env
+.env

@@ -1,0 +1,20 @@
+[project]
+name = "table-deck-backend"
+version = "0.1.0"
+description = "Table Deck 汇报 Web 后端"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "S", "TRY", "PLW"]
+# FastAPI's Depends/File defaults are idiomatic; prefer Annotated, allow both.
+ignore = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["deck"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
